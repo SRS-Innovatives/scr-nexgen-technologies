@@ -17,17 +17,11 @@ export default function Navbar() {
       <nav className="mx-auto flex h-[76px] max-w-[1440px] items-center justify-between px-6 sm:px-10 lg:px-[7.2%]">
         {/* Brand */}
         <a href="/" className="flex items-center gap-3">
-          <span className="flex -skew-x-[25deg] items-center gap-[4px]">
-            <span className="h-[27px] w-[10px] rounded-full bg-gradient-to-b from-[#a78bfa] to-[#7654ed]" />
-            <span className="mt-1 h-[21px] w-[10px] rounded-full bg-gradient-to-b from-[#ffb18f] to-[#f18b9b]" />
-          </span>
-
-          <span
-            className="text-[19px] font-extrabold tracking-[-0.8px] text-[#171725]"
-            style={{ fontFamily: "var(--font-manrope)" }}
-          >
-            BRAND<span className="text-[#7658f5]">.</span>
-          </span>
+          <img
+            src="/logo.png"
+            alt="SCR NexGen Technologies"
+            className="h-14 w-auto object-contain"
+          />
         </a>
 
         {/* Desktop links */}
